@@ -1,0 +1,136 @@
+# Website Layout with Navigation Bar and Banner Image
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+    }
+
+    /* Navigation Bar */
+    nav {
+      width: 100%;
+      background-color: #222;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      color: white;
+      font-size: 28px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00bfff;
+    }
+
+    /* Banner Section */
+    .banner {
+      width: 100%;
+      height: 500px;
+      background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .banner-content {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .banner-content h2 {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+
+    .banner-content p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .banner-content button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      background-color: #00bfff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .banner-content button:hover {
+      background-color: #008ecc;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <h1>MyWebsite</h1>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <div class="banner-content">
+      <h2>Welcome to My Website</h2>
+      <p>Create amazing websites with HTML and CSS</p>
+      <button>Learn More</button>
+    </div>
+  </section>
+
+</body>
+</html>
+```
+
+### Features
+
+* Responsive navigation bar
+* Full-width banner image
+* Hover effects on menu items and button
+* Clean modern layout
+
+```
